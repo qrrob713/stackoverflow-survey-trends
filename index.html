@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stack Overflow Survey Trends 2020-2026</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:40px;
+    background:#f4f6f9;
+}
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+.chart-box{
+    background:white;
+    padding:20px;
+    margin-bottom:30px;
+    border-radius:10px;
+}
+h1{
+    text-align:center;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Stack Overflow Developer Survey Trends (2020-2026)</h1>
+
+<div class="chart-box">
+<h2>Web Technologies Popularity (2025)</h2>
+<canvas id="webChart"></canvas>
+</div>
+
+<div class="chart-box">
+<h2>AI Adoption</h2>
+<canvas id="aiChart"></canvas>
+</div>
+
+<div class="chart-box">
+<h2>Database Trends</h2>
+<canvas id="dbChart"></canvas>
+</div>
+
+</div>
+
+<script>
+new Chart(document.getElementById('webChart'),{
+type:'bar',
+data:{
+labels:['JavaScript','HTML/CSS','SQL','Python','TypeScript'],
+datasets:[{
+label:'Usage %',
+data:[66,61.9,58.6,57.9,43.6],
+backgroundColor:'#36A2EB'
+}]
+}
+});
+
+new Chart(document.getElementById('aiChart'),{
+type:'line',
+data:{
+labels:['2023','2024'],
+datasets:[{
+label:'Using or Planning to Use AI (%)',
+data:[70,76],
+borderColor:'green',
+fill:false
+}]
+}
+});
+
+new Chart(document.getElementById('dbChart'),{
+type:'bar',
+data:{
+labels:['MySQL','PostgreSQL','MongoDB'],
+datasets:[{
+label:'Relative Popularity Trend',
+data:[80,90,70],
+backgroundColor:['orange','blue','green']
+}]
+}
+});
+</script>
+
+</body>
+</html>
